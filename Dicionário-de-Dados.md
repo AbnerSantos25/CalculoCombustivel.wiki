@@ -11,7 +11,7 @@
 
 |         | |
 |--------------------|-------------------------|
-| Campo              | TipoCombustivel         |
+| Campo              | Tipo         |
 | Tipo de Dado       | TipoCombustivel         |
 | Pode ser Nulo      | Não                     |
 | Chave Primária     | Não                     |
