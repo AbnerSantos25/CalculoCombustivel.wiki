@@ -14,7 +14,7 @@
 | Pós condição           | O resultado deve ser exibido na tela, levando em consideração o cálculo.       | 
 | Efeitos colaterais     | Nenhum |
 
-![Diagrama de Sequência RF01](https://i.ibb.co/Tw9FWNr/calcular-sequencia-drawio-1.png)
+![Diagrama de Sequência RF01](https://i.ibb.co/wCqFZXz/sequencia3-1-drawio.png)
 
 | RF02       | Editar Dados do Carro   | 
 |------------------------|----------------------------|
