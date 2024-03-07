@@ -14,6 +14,8 @@
 | Pós condição           | O resultado deve ser exibido na tela, levando em consideração o cálculo.       | 
 | Efeitos colaterais     | Nenhum |
 
+![Diagrama de Sequência RF01](https://i.ibb.co/Tw9FWNr/calcular-sequencia-drawio-1.png)
+
 | RF02       | Editar Dados do Carro   | 
 |------------------------|----------------------------|
 | Função                 | Permitir ao usuário editar os dados de consumo do carro.         | 
@@ -26,6 +28,8 @@
 | Pré-condição           | Nenhuma       | 
 | Pós condição           | Os dados informados são armazenados no sistema.       | 
 | Efeitos colaterais     | Nenhum |
+
+![Editar dados do carro RF02](https://i.ibb.co/g41DDTS/editarcarro-sequencia-drawio.png)
 
 |  F03       | Iniciar Sistema   | 
 |------------------------|--------------------|
@@ -40,6 +44,8 @@
 | Pós condição           | Menu principal é exibido na tela.       | 
 | Efeitos colaterais     | Nenhum |
 
+![Iniciar sistema RF03](https://i.ibb.co/FD7cWgc/Iniciarsistema-sequencia-drawio.png)
+
 | RF04       | Encerrar Sistema   | 
 |------------------------|--------------------|
 | Função                 | Permitir ao usuário encerrar o sistema.         | 
@@ -52,3 +58,5 @@
 | Pré-condição           | Nenhuma       | 
 | Pós condição           | O sistema é encerrado após a confirmação do usuário.       | 
 | Efeitos colaterais     | Nenhum |
+
+![Encerrar sistema RF04](https://i.ibb.co/0G2cjM7/encerrar-sequencia-drawio.png)
