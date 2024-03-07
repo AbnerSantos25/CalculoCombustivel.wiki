@@ -1,5 +1,5 @@
 ### Diagrama de Classes 
-![Diagrama de Classes](https://i.ibb.co/vXmfQRc/classe-diagrama-drawio.png)
+![Diagrama de Classes](https://i.ibb.co/NWfkJCS/Thiago-Cavagna-drawio.png)
 
 | RF01       | Calcular Consumo   | 
 |------------------------|--------------------|
